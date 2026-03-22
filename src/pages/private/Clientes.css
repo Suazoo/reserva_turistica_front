@@ -1,0 +1,128 @@
+.clientes-page {
+  padding: 25px;
+  background: #f7f3ea;
+  font-family: "Inter", sans-serif;
+}
+
+.clientes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.clientes-title {
+  font-size: 30px;
+  font-weight: 800;
+  color: #3b3b3b;
+}
+
+.btn-nuevo {
+  padding: 10px 16px;
+  background: #1d6be8;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.btn-nuevo:hover {
+  background: #1555bb;
+}
+
+.clientes-search-wrapper input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #dacdbb;
+  background: white;
+  font-size: 15px;
+  transition: 0.25s;
+  margin-bottom: 20px;
+}
+
+.clientes-search-wrapper input:focus {
+  border-color: #b8955c;
+  background: #fffdf9;
+  box-shadow: 0 0 0 2px rgba(184,149,92,0.25);
+  outline: none;
+}
+
+.clientes-table-container {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid #e8e0d3;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.08);
+}
+
+.clientes-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.clientes-table thead {
+  background: #b8955c;
+  color: white;
+}
+
+.clientes-table th {
+  padding: 14px;
+  text-align: left;
+  font-size: 15px;
+}
+
+.clientes-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #e7dfd1;
+  font-size: 15px;
+  color: #3b3b3b;
+}
+
+.clientes-table tbody tr:hover {
+  background: #fff7ed;
+}
+
+.sin-clientes {
+  text-align: center;
+  padding: 30px;
+  font-weight: 600;
+  color: #6a6a6a;
+}
+
+.acciones {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-editar {
+  padding: 8px 12px;
+  background: #1d6be8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.btn-editar:hover {
+  background: #1555bb;
+}
+
+.btn-eliminar {
+  padding: 8px 12px;
+  background: #d9534f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.btn-eliminar:hover {
+  background: #c94742;
+}
